@@ -946,6 +946,37 @@
       },
       "featured": false,
       "updated_at": "2026-05-31"
+    },
+    {
+      "identity": "akii-technologies-ltd/keyword-clustering",
+      "name": "keyword-clustering",
+      "namespace": "akii-technologies-ltd",
+      "version": "3.0.4",
+      "description": "Groups SEO keywords by topic and search intent and maps each group to a page.",
+      "targets": [
+        "claude"
+      ],
+      "tags": [
+        "seo",
+        "keyword-research",
+        "site-architecture"
+      ],
+      "source": {
+        "type": "git",
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer.git",
+        "path": "skills/keyword-clustering",
+        "ref": "1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8",
+        "sync_metadata": false
+      },
+      "maintainers": [
+        "akii-technologies-ltd"
+      ],
+      "license": "MIT",
+      "trust": {
+        "level": "community"
+      },
+      "featured": false,
+      "updated_at": "2026-12-02"
     }
   ]
 }
